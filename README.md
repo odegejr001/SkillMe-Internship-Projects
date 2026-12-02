@@ -80,14 +80,12 @@ Run the continuous file watcher:
 python filewatch.py
 ```
 
-It watches `test_folder` with SHA-256. Press `Ctrl+C` to stop it. To choose another folder, algorithm, or polling interval:
-
 ```powershell
 python filewatch.py test_folder --algorithm sha256 --interval 1
 python filewatch.py test_folder --algorithm sha1
 ```
 
-The watcher is a demonstration of defensive file integrity monitoring. It compares hashes observed during consecutive polls; it does not identify which person or process made a change.
+The watcher is a demonstration of defensive file integrity monitoring. It does not identify which person or process made a change.
 
 ## File baseline and integrity check
 
@@ -98,10 +96,5 @@ python filewatch.py baseline test_folder --baseline baseline.json
 python filewatch.py check test_folder --baseline baseline.json
 ```
 
-The baseline command scans subfolders and saves SHA-256 hashes, sizes, and last-modified times in `baseline.json`. The check command reports added, modified, and deleted files separately, including metadata for modified and deleted files where available.
-
-Run the automated tests:
-
-```powershell
-python -m pytest -q
-```
+- The *baseline* command scans subfolders and saves SHA-256 hashes, sizes, and last-modified times in `baseline.json`.
+- The *check* command reports added, modified, and deleted files separately, including metadata for modified and deleted files where available.
