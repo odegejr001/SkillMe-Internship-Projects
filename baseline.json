@@ -1,0 +1,48 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "alpha.txt": {
+      "hash": "e83160a7fa19ffd856fdbea621d7a9aefe1fc584887b86a841499004b2f47cb4",
+      "last_modified": "2026-11-25T08:02:05.973632+00:00",
+      "mtime_ns": 1795593725973632400,
+      "size": 54
+    },
+    "bravo.txt": {
+      "hash": "f0ab838d54eaab1f5c128ecf7d49f4bec40262eb65a5ddd822d47369a53db738",
+      "last_modified": "2026-11-28T01:31:40.985418+00:00",
+      "mtime_ns": 1795829500985418200,
+      "size": 83
+    },
+    "charlie.txt": {
+      "hash": "cb496ee7fd9bea883fc3bdf685c55f21839d20ad79d1cb3b63c7b0d79d03f14c",
+      "last_modified": "2026-11-25T08:03:12.429499+00:00",
+      "mtime_ns": 1795593792429499400,
+      "size": 30
+    },
+    "delta.txt": {
+      "hash": "35070203de199deebf4cfcc2726d719acde57f0b0bf1346d279907c15420edfa",
+      "last_modified": "2026-11-25T08:02:33.962962+00:00",
+      "mtime_ns": 1795593753962962100,
+      "size": 42
+    },
+    "echo.txt": {
+      "hash": "bc2c0734da5e0c982f5d86d26c7f15140d05f9f0f24a81524c9e2a7c6b45d786",
+      "last_modified": "2026-11-25T08:02:40.483795+00:00",
+      "mtime_ns": 1795593760483795300,
+      "size": 43
+    },
+    "foxtrot.txt": {
+      "hash": "aefed28db5e65cbd9adcd866a26fee7a7ec547534302ed84917d27006bcc3795",
+      "last_modified": "2026-11-25T08:02:49.110251+00:00",
+      "mtime_ns": 1795593769110250800,
+      "size": 37
+    },
+    "golf.txt": {
+      "hash": "45723a7de95dab13c3f2cae7f493a7fc48757569c5e870b6438b2725cdc79246",
+      "last_modified": "2026-11-25T08:06:58.346733+00:00",
+      "mtime_ns": 1795594018346732500,
+      "size": 54
+    }
+  },
+  "folder": "C:\\Users\\odege\\Documents\\VSCode\\SkillMe IT\\Week1\\test_folder"
+}
